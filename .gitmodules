@@ -1,0 +1,4 @@
+[submodule "inlcppmangle"]
+	path = inlcppmangle
+	url = https://github.com/Mozz3d/inlcppmangle
+	branch = main
